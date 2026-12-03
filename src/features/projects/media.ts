@@ -1,5 +1,5 @@
 import lazuli from "../../assets/projects/lazuli.png";
-import nova from "../../assets/projects/nova.png";
+import nova from "../../assets/projects/nova.jpg";
 
 // Product captures are independent of the localized project copy.
 export const projectMedia = {

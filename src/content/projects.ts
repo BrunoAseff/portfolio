@@ -28,7 +28,7 @@ export const projects = [
     id: "nova",
     name: "Nova",
     links: {
-      website: "https://nova-pied-omega.vercel.app",
+      website: "https://nova.brunoaseff2.workers.dev",
       repository: "https://github.com/BrunoAseff/nova",
     },
     content: {
